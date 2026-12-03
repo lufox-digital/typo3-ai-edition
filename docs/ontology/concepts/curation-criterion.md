@@ -40,5 +40,5 @@ flowchart LR
 
 # Notes
 
-- The `verifiedBy` row to `.github/workflows/edition.yml` cites the smoke run; the same workflow also runs the organisation license check (`uses: netresearch/typo3-ci-workflows/.github/workflows/license-check.yml@main`). One row per target keeps the stored answers free of duplicate test lines.
+- The `verifiedBy` row to `.github/workflows/edition.yml` cites the smoke run; the same workflow also runs the organisation license check (`uses: lufox-digital/typo3-ci-workflows/.github/workflows/license-check.yml@main`). One row per target keeps the stored answers free of duplicate test lines.
 - `verifiedBy` `docs/release-checklist.md` is a hypothesis: the checklist is prose that a person ticks in the release pull request, and no code or configuration of this repository reads it, so no literal would disappear if the review stopped.
