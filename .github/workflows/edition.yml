@@ -112,7 +112,7 @@ jobs:
     # The org-wide deny check (SSPL, BSL, BUSL) on the edition's own resolve.
     # The allowlist in Build/license-allowlist.txt is stricter and runs in
     # every smoke cell.
-    uses: netresearch/typo3-ci-workflows/.github/workflows/license-check.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/license-check.yml@main
     permissions:
       contents: read
     with:
