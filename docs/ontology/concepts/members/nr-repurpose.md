@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Edition Member
 title: "Content Repurpose (netresearch/nr-repurpose)"
 description: "Required member of the edition: Turns a page or PDF into a podcast, diagram, story or text variants."

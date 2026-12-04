@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Concept
 title: "Version range"
 description: "The constraint ~X.Y.Z of a member: the version a green compatibility run installed, plus later patch releases of that minor."

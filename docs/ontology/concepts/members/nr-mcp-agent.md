@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Edition Member
 title: "AI Chat (netresearch/nr-mcp-agent)"
 description: "Required member of the edition: Chat assistant in the TYPO3 backend with tool calling."

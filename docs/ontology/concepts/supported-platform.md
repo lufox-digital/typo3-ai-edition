@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Concept
 title: "Supported platform"
 description: "TYPO3 14.3 LTS and PHP 8.3 to 8.5: the intersection of the members constraints."
