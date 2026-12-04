@@ -1,6 +1,6 @@
 # Security Policy
 
-The organisation-wide policy applies: [netresearch/.github SECURITY.md](https://github.com/lufox-digital/.github/blob/main/SECURITY.md). Do not open a public issue for a vulnerability.
+The organisation-wide policy applies: [lufox-digital/.github SECURITY.md](https://github.com/lufox-digital/.github/blob/main/SECURITY.md). Do not open a public issue for a vulnerability.
 
 ## Where to report
 
