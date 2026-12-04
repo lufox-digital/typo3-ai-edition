@@ -32,7 +32,7 @@ jobs:
       id-token: write
     with:
       tag: ${{ github.ref_name }}
-      identity-regexp: '^https://github\.com/netresearch/\.github/\.github/workflows/release-source-archive\.yml@'
+      identity-regexp: '^https://github\.com/lufox-digital/\.github/\.github/workflows/release-source-archive\.yml@'
       signer-workflow: lufox-digital/.github/.github/workflows/release-source-archive.yml
 
   packagist:
