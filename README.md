@@ -1,10 +1,10 @@
 # TYPO3 AI Edition
 
-[![Edition](https://github.com/netresearch/typo3-ai-edition/actions/workflows/edition.yml/badge.svg)](https://github.com/netresearch/typo3-ai-edition/actions/workflows/edition.yml)
+[![Edition](https://github.com/lufox-digital/typo3-ai-edition/actions/workflows/edition.yml/badge.svg)](https://github.com/lufox-digital/typo3-ai-edition/actions/workflows/edition.yml)
 [![Packagist](https://img.shields.io/packagist/v/netresearch/typo3-ai-edition)](https://packagist.org/packages/netresearch/typo3-ai-edition)
 [![License](https://img.shields.io/packagist/l/netresearch/typo3-ai-edition)](LICENSE)
 
-One Composer package that installs the Netresearch AI extensions for TYPO3 in versions that were installed and tested together. It contains no code: it is a Composer [metapackage](https://getcomposer.org/doc/04-schema.md#type) whose constraints pin each extension to the range a compatibility run proved.
+One Composer package that installs the Lufox AI extensions for TYPO3 in versions that were installed and tested together. It contains no code: it is a Composer [metapackage](https://getcomposer.org/doc/04-schema.md#type) whose constraints pin each extension to the range a compatibility run proved.
 
 ```bash
 composer require netresearch/typo3-ai-edition
@@ -65,9 +65,9 @@ The organisation's `license-check.yml` additionally refuses SSPL, BSL and BUSL.
 
 ## Manual review status
 
-The [release checklist](docs/release-checklist.md) lists the manual reviews for backend and frontend accessibility, provider data processing agreements and AI Act transparency. The [release notes](https://github.com/netresearch/typo3-ai-edition/releases) record which reviews were completed or skipped for each version.
+The [release checklist](docs/release-checklist.md) lists the manual reviews for backend and frontend accessibility, provider data processing agreements and AI Act transparency. The [release notes](https://github.com/lufox-digital/typo3-ai-edition/releases) record which reviews were completed or skipped for each version.
 
-For [1.0.0](https://github.com/netresearch/typo3-ai-edition/releases/tag/v1.0.0) and [1.1.0](https://github.com/netresearch/typo3-ai-edition/releases/tag/v1.1.0), the compatibility run passed. The accessibility, provider agreement and AI Act items were all unreviewed in both releases. A site operator still needs to assess the chosen providers, site configuration and editorial workflow.
+For [1.0.0](https://github.com/lufox-digital/typo3-ai-edition/releases/tag/v1.0.0) and [1.1.0](https://github.com/lufox-digital/typo3-ai-edition/releases/tag/v1.1.0), the compatibility run passed. The accessibility, provider agreement and AI Act items were all unreviewed in both releases. A site operator still needs to assess the chosen providers, site configuration and editorial workflow.
 
 The edition contains no accessibility overlay, by design: accessibility belongs in the source and the editorial process.
 

@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Competency Question
 title: "A member releases a new minor version"
 description: "What does a new minor version of a member, for example nr-llm, require of the edition?"

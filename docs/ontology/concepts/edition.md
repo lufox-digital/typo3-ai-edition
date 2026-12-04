@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Concept
 title: "Edition"
 description: "The Composer metapackage netresearch/typo3-ai-edition: member constraints that a compatibility run installed and tested together."

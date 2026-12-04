@@ -1,6 +1,6 @@
 # Contributing
 
-The organisation-wide rules apply: [netresearch/.github CONTRIBUTING.md](https://github.com/netresearch/.github/blob/main/CONTRIBUTING.md) (Conventional Commits, signed commits with DCO sign-off, pull requests against `main`).
+The organisation-wide rules apply: [netresearch/.github CONTRIBUTING.md](https://github.com/lufox-digital/.github/blob/main/CONTRIBUTING.md) (Conventional Commits, signed commits with DCO sign-off, pull requests against `main`).
 
 ## What belongs here
 

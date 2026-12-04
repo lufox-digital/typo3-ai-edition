@@ -1,6 +1,6 @@
 ---
 # SPDX-License-Identifier: GPL-2.0-or-later
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Edition Member
 title: "Browser AI (netresearch/nr-browser-ai)"
 description: "Suggested member of the edition: On-device assistant for the current page in Chrome's built-in AI."

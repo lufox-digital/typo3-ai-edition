@@ -1,6 +1,6 @@
 {
     "name": "netresearch/typo3-ai-edition",
-    "description": "TYPO3 AI Edition: installs the Netresearch AI extensions for TYPO3 in versions tested together.",
+    "description": "TYPO3 AI Edition: installs the Lufox AI extensions for TYPO3 in versions tested together.",
     "type": "metapackage",
     "license": "GPL-2.0-or-later",
     "keywords": [
@@ -11,19 +11,19 @@
         "distribution",
         "edition"
     ],
-    "homepage": "https://github.com/netresearch/typo3-ai-edition",
+    "homepage": "https://github.com/lufox-digital/typo3-ai-edition",
     "authors": [
         {
-            "name": "Netresearch DTT GmbH",
-            "email": "info@netresearch.de",
-            "homepage": "https://www.netresearch.de/",
+            "name": "Lufox Digital GmbH",
+            "email": "info@lufox.de",
+            "homepage": "https://www.lufox.de/",
             "role": "Manufacturer"
         }
     ],
     "support": {
-        "issues": "https://github.com/netresearch/typo3-ai-edition/issues",
-        "source": "https://github.com/netresearch/typo3-ai-edition",
-        "security": "https://github.com/netresearch/typo3-ai-edition/security/policy"
+        "issues": "https://github.com/lufox-digital/typo3-ai-edition/issues",
+        "source": "https://github.com/lufox-digital/typo3-ai-edition",
+        "security": "https://github.com/lufox-digital/typo3-ai-edition/security/policy"
     },
     "require": {
         "php": "^8.3",
