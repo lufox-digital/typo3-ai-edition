@@ -27,7 +27,7 @@ flowchart LR
   c -.->|"verifiedBy (hypothesis)"| n2
   n3 -->|"constrainedBy"| c
   n4 -.->|"constrainedBy (hypothesis)"| c
-  classDef focus fill:#2F99A4,stroke:#15585E,color:#ffffff
+  classDef focus fill:#2563EB,stroke:#15171C,color:#ffffff
   class c focus
 ```
 

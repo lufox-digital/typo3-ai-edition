@@ -27,7 +27,7 @@ flowchart LR
   c -.->|"constrainedBy (hypothesis)"| n2
   c -->|"derivedFrom"| n3
   c -->|"implementedBy"| n4
-  classDef focus fill:#2F99A4,stroke:#15585E,color:#ffffff
+  classDef focus fill:#2563EB,stroke:#15171C,color:#ffffff
   class c focus
 ```
 
