@@ -39,7 +39,7 @@ flowchart LR
   n8 -->|"constrainedBy"| c
   n9 -->|"constrainedBy"| c
   n10 -->|"constrainedBy"| c
-  classDef focus fill:#2F99A4,stroke:#15585E,color:#ffffff
+  classDef focus fill:#2563EB,stroke:#15171C,color:#ffffff
   class c focus
 ```
 
