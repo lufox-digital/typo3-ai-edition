@@ -3,14 +3,14 @@
 # SPDX-FileCopyrightText: Lufox Digital GmbH
 type: Edition Member
 title: "AI Cowriter (netresearch/t3-cowriter)"
-description: "Required member of the edition: Writing assistant in CKEditor."
+description: "Required member of the edition: Writing, revising and translating content with AI, and suggestions for page titles, URLs, SEO and social media texts."
 status: draft
 timestamp: 2026-11-27
 ---
 
 # Definition
 
-AI Cowriter is the Composer package `netresearch/t3-cowriter`. Writing assistant in CKEditor. It is a required member of the edition. Its version range in the edition admits patch releases of one minor version only.
+AI Cowriter is the Composer package `netresearch/t3-cowriter`. Writing, revising and translating content with AI, and suggestions for page titles, URLs, SEO and social media texts. It is a required member of the edition. Its version range in the edition admits patch releases of one minor version only.
 
 # Neighbours
 
