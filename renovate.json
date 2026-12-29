@@ -5,10 +5,10 @@
   ],
   "packageRules": [
     {
-      "description": "A new member minor is proposed as a pull request so Edition CI tests it, and lands with the next edition release, never by auto-merge (docs/decisions/0001-typo3-ai-edition.md)",
+      "description": "A new member version is proposed as a pull request so Edition CI tests it, and lands with the next edition release, never by auto-merge (docs/decisions/0001-typo3-ai-edition.md). bump raises the lower limit of every member with a newer release, also inside its range: with replace, a member kept a lower limit that the new minor of another member does not accept, and the floor cell failed.",
       "matchManagers": ["composer"],
       "matchPackageNames": ["netresearch/*"],
-      "rangeStrategy": "replace",
+      "rangeStrategy": "bump",
       "automerge": false,
       "addLabels": ["deps-no-automerge"]
     },
