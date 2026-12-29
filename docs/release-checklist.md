@@ -14,6 +14,14 @@ Copy the list below into the description of the release pull request (`release/v
 - [ ] The job summary of the floor cell (PHP 8.3, lowest) lists exactly the floors in `composer.json`, for the required and the suggested members.
 - [ ] License allowlist and the organisation license check passed. Any new identifier on `Build/license-allowlist.txt` is explained in `docs/decisions/`.
 
+## Upgrade
+
+Edition CI installs into a new project only, so it does not test an update.
+
+- [ ] The upgrade commands of the release notes were run in a throw-away project that has the last edition release installed: once without the suggested members, and once with them at versions that were current at the last release.
+- [ ] Every upgrade wizard that the notes name was run on a record that it has to change.
+- [ ] After the update, the backend pages that Edition CI opens were opened in that project.
+
 ## Manual curation
 
 For every member whose version changed since the previous edition release:
