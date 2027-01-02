@@ -16,9 +16,9 @@ vendor/bin/typo3 extension:setup
 | Extension | Package | Range | Purpose |
 | --- | --- | --- | --- |
 | LLM Foundation | [`netresearch/nr-llm`](https://packagist.org/packages/netresearch/nr-llm) | `~0.56.0` | Provider configuration, encrypted API keys, chat, translation, vision and embedding services for every other extension |
-| Secrets Vault | [`netresearch/nr-vault`](https://packagist.org/packages/netresearch/nr-vault) | `~1.16.0` | Envelope-encrypted storage for API keys and credentials |
+| Secrets Vault | [`netresearch/nr-vault`](https://packagist.org/packages/netresearch/nr-vault) | `~1.16.1` | Envelope-encrypted storage for API keys and credentials |
 | AI Cowriter | [`netresearch/t3-cowriter`](https://packagist.org/packages/netresearch/t3-cowriter) | `~3.28.15` | Writing, revising and translating content with AI, and suggestions for page titles, URLs, SEO and social media texts |
-| AI Chat | [`netresearch/nr-mcp-agent`](https://packagist.org/packages/netresearch/nr-mcp-agent) | `~0.40.5` | Chat assistant in the TYPO3 backend with tool calling |
+| AI Chat | [`netresearch/nr-mcp-agent`](https://packagist.org/packages/netresearch/nr-mcp-agent) | `~0.40.6` | Chat assistant in the TYPO3 backend with tool calling |
 | Landing Page Generator | [`netresearch/nr-landingpage`](https://packagist.org/packages/netresearch/nr-landingpage) | `~0.10.3` | Backend wizard that drafts landing pages |
 | Content Repurpose | [`netresearch/nr-repurpose`](https://packagist.org/packages/netresearch/nr-repurpose) | `~0.18.1` | Turns a page or PDF into a podcast, diagram, story or text variants |
 
